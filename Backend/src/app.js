@@ -7,8 +7,8 @@ import {directedUrl } from "./controllers/url.controller.js";
 const app = express();
 
 const allowedOrigins = [
-  "https://shortly-victus23.vercel.app/api/url",
-  "http://localhost:5173",  
+  "https://shortly-git-main-victus23.vercel.app",
+  "http://localhost:5173",
 ];
 
 app.use(
