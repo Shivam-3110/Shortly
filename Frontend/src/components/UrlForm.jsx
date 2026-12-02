@@ -36,7 +36,7 @@ export default function UrlForm({ onShorten, loading, error, success }) {
           <span>✓</span>
           <span>{success}</span>
           <a
-            href={`http://localhost:3000/${success.split(": ")[1]}`}
+            href={`${import.meta.env.VITE_REDIRECT_URL}/${success.split(": ")[1]}`}
             target="_blank"
             rel="noreferrer"
             className="ml-auto text-violet-600 underline font-medium"

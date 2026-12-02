@@ -1,4 +1,4 @@
-const BASE = "http://localhost:3000";
+const BASE = import.meta.env.VITE_REDIRECT_URL;
 
 export default function UrlTable({ urls, onDelete }) {
   if (!urls.length) {
