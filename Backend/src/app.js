@@ -9,6 +9,8 @@ const app = express();
 const allowedOrigins = [
   "https://shortly-git-main-victus23.vercel.app",
   "http://localhost:5173",
+  "https://shortly-victus23.vercel.app",
+  "https://shortly-blush-two.vercel.app"
 ];
 
 app.use(
